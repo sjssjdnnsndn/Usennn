@@ -1,0 +1,10 @@
+telethon==1.42.0
+py-tgcalls==2.2.11
+ntgcalls==2.1.0
+aiohttp>=3.9.0
+ffmpeg-python>=0.2.0
+Pillow>=10.0.0
+deep-translator>=1.11.4
+langdetect>=1.0.9
+requests>=2.31.0
+beautifulsoup4>=4.9.1
